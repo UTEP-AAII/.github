@@ -5,8 +5,8 @@ labels: step
 ---
 
 ## Kind
-<!-- One of: Step 1 requirements, Step 1 client sign-off, Step 2 feasibility, Step 3 design,
-     Step 4 plan, Step 8 validation, Step 9 release, Process change. -->
+<!-- One of: Step 1 requirements, Step 1 client sign-off, Step 2 feasibility, Step 3a architecture,
+     Step 3b slice design, Step 4 plan, Step 8 validation, Step 9 release, Process change. -->
 
 ## Output
 <!-- What this produces and where it goes, for example `docs/requirements/<project>.md`. -->
