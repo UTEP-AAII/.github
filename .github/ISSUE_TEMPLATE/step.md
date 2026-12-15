@@ -19,6 +19,6 @@ labels: step
      the holder of the originals, the client, or a second reviewer. -->
 
 ## Done when
-- [ ] The output exists at the path above and follows its template
+- [ ] The output exists at the path above (and follows its template, if it has one)
 - [ ] A pull request that closes this issue is merged, reviewed as "Who reviews" requires
 - [ ] Any sign-off or approval it needs is recorded and linked here

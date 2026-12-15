@@ -9,8 +9,9 @@ have its own copy. They hold no project data.
   - **Step or process work**: a lifecycle step deliverable or a process change, for projects on the
     AI-Assisted Software Engineering Standard.
 
-These match the issue templates in the standard's `project-template/`. Change them there first,
-then here, through a pull request.
+These are the issue templates from the standard's `project-template/`, generalized slightly for
+projects not on the standard. Change them there first, then here. Every change here goes through a
+pull request reviewed as the standard's "Who reviews" rules require for control files.
 
 Project boards: start from the organization's "Lab Project Board" template (New project, then the
 UTEP-AAII templates).
