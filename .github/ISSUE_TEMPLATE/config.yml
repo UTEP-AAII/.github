@@ -1,0 +1,2 @@
+# Lab-wide default. A repository with its own .github/ISSUE_TEMPLATE folder uses its own instead.
+blank_issues_enabled: true
